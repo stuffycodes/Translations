@@ -708,7 +708,6 @@
   "ff.talking_skull.activate": "<%1$s> さあ、乗って :)",
   "ff.sculkadillo": "スカルカディロ",
   "ff.sculkadillo.thanks": "<%1$s> %2$sをありがとう。さあ急いで、滑車に乗るための時間は%3$sしかない",
-  "ff.sculkadillo.ride": "<%1$s> 分かった、乗せてやるよ。滑車に乗るには%2$sが必要だ",
   "ff.sculkadillo.broke": "<%1$s> おい、もし%2$sを渡せないなら、自力でアスレチックをして登るしかないぞ。",
   "ff.crab": "カニ",
   "ff.crab.prompt": "<%1$s> もし%2$sをお持ちなら、その鍵を磨いて差し上げますよ。すぐにリセットできるはずです！",
