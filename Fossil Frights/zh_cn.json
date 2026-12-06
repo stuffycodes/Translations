@@ -752,7 +752,6 @@
   "ff.talking_skull.activate": "<%1$s> 跳进去吧 :)",
   "ff.sculkadillo": "幽匿犰狳",
   "ff.sculkadillo.thanks": "<%1$s> 谢谢你的 %2$s，现在快点，你有 %3$s 时间乘坐升降机。",
-  "ff.sculkadillo.ride": "<%1$s> 好吧，我载你一程，你有 %2$s 的时间乘坐滑轮。",
   "ff.sculkadillo.broke": "<%1$s> 伙计，如果你拿不出 %2$s，那你就只能自己跑酷上去了。",
   "ff.crab": "螃蟹",
   "ff.crab.prompt": "<%1$s> 如果你有 %2$s，我可以帮你打磨那把钥匙，应该马上就能重置！",
